@@ -1,0 +1,21 @@
+*.bmp
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.tiff
+*.webp
+*.svg
+*.ico
+
+# 排除图片文件夹
+images/
+photos/
+pictures/
+
+# 可以保留其他文件
+automated_image_classification.py
+model_training.py
+logs/
+results/
+saved_model/
